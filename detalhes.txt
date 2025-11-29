@@ -1,0 +1,5 @@
+Modelo: U-Net
+Encoder (backbone): ResNet34
+Pesos do encoder: pré-treinados no ImageNet
+Entrada: 3 canais (RGB)
+Saída: 5 classes de segmentação (LandCover.ai possui 5 classes)

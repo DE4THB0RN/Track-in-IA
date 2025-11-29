@@ -1,0 +1,140 @@
+
+================ Sequencial - CPU ================
+
+Device: cpu
+Batch size: 4
+Workers: 2
+Epoch time: 154.37s
+Batch time (avg): 13.0858s
+Throughput: 0.27 images/s
+CPU usage: 63.9%
+
+================ Sequencial - CUDA ================
+
+Device: cuda
+Batch size: 4
+Workers: 2
+Epoch time: 37.51s
+Batch time (avg): 0.4758s
+Throughput: 1.09 images/s
+CPU usage: 98.7%
+
+================ Strong Scaling CPU 1 workers ================
+
+Device: cpu
+Batch size: 4
+Workers: 1
+Epoch time: 140.42s
+Batch time (avg): 12.4219s
+Throughput: 0.29 images/s
+CPU usage: 84.0%
+
+================ Strong Scaling CPU 2 workers ================
+
+Device: cpu
+Batch size: 4
+Workers: 2
+Epoch time: 144.90s
+Batch time (avg): 12.6528s
+Throughput: 0.28 images/s
+CPU usage: 79.8%
+
+================ Strong Scaling CPU 4 workers ================
+
+Device: cpu
+Batch size: 4
+Workers: 4
+Epoch time: 148.14s
+Batch time (avg): 11.8739s
+Throughput: 0.28 images/s
+CPU usage: 75.8%
+
+================ Strong Scaling CUDA 1 workers ================
+
+Device: cuda
+Batch size: 4
+Workers: 1
+Epoch time: 45.66s
+Batch time (avg): 0.0358s
+Throughput: 0.90 images/s
+CPU usage: 61.0%
+
+================ Strong Scaling CUDA 2 workers ================
+
+Device: cuda
+Batch size: 4
+Workers: 2
+Epoch time: 36.97s
+Batch time (avg): 0.1016s
+Throughput: 1.11 images/s
+CPU usage: 98.5%
+
+================ Strong Scaling CUDA 4 workers ================
+
+Device: cuda
+Batch size: 4
+Workers: 4
+Epoch time: 37.84s
+Batch time (avg): 0.1436s
+Throughput: 1.08 images/s
+CPU usage: 95.0%
+
+================ Weak Scaling CPU batch 4 ================
+
+Device: cpu
+Batch size: 4
+Workers: 2
+Epoch time: 142.37s
+Batch time (avg): 12.0592s
+Throughput: 0.29 images/s
+CPU usage: 81.8%
+
+================ Weak Scaling CPU batch 8 ================
+
+Device: cpu
+Batch size: 8
+Workers: 2
+Epoch time: 160.17s
+Batch time (avg): 24.1302s
+Throughput: 0.26 images/s
+CPU usage: 75.0%
+
+================ Weak Scaling CPU batch 16 ================
+
+Device: cpu
+Batch size: 16
+Workers: 2
+Epoch time: 172.21s
+Batch time (avg): 48.3852s
+Throughput: 0.24 images/s
+CPU usage: 74.6%
+
+================ Weak Scaling CUDA batch 4 ================
+
+Device: cuda
+Batch size: 4
+Workers: 2
+Epoch time: 42.70s
+Batch time (avg): 0.0967s
+Throughput: 0.96 images/s
+CPU usage: 97.1%
+
+================ Weak Scaling CUDA batch 8 ================
+
+Device: cuda
+Batch size: 8
+Workers: 2
+Epoch time: 43.96s
+Batch time (avg): 0.3074s
+Throughput: 0.93 images/s
+CPU usage: 89.5%
+
+================ Weak Scaling CUDA batch 16 ================
+
+Device: cuda
+Batch size: 16
+Workers: 2
+Epoch time: 42.54s
+Batch time (avg): 0.2200s
+Throughput: 0.96 images/s
+CPU usage: 90.6%
